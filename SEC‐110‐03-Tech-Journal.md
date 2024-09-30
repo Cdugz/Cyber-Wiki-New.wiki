@@ -1,0 +1,799 @@
+GLOSSARY
+
+Accounting creates a record that is preserved of who accessed the network, what resources they accessed, and when they disconnected from the network.
+
+Shadow IT: The process of bypassing corporate approval for technology purchases
+
+Zero-Day Attack: Vulnerabilities can be exploited by attackers before anyone else even knows it exists.
+
+A stream cipher takes one character and replaces it with another.
+
+A block cipher manipulates an entire block of plaintext at one time.
+
+A sponge function takes an input string of any length and returns a string of any requested variable length.
+
+Data minimization; Limiting the collection of data, storage, and use of data to what is strictly necessary.
+
+Data masking; Concealing data elements to prevent unauthorized access to sensitive information.
+
+Tokenization; Replacing sensitive data with non-sensitive placeholders.
+
+Restrictions; Controls that limit data access based on roles and responsibilities.
+
+Segmentation; Dividing network resources into separate segments to control access and reduce potential attack vectors.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+8/29/24
+
+Three types of security protections: CIA
+
+Confidentiality ensures that only approved individuals may access information.
+Integrity ensures that information is correct and unaltered.
+Availability ensures that information is accessible to authorized users.
+
+Three Principles of Security: AAA
+
+Authentication is the act of ensuring a user’s credentials are authentic.
+Authorization grants permission for a user to take a particular action.
+Accounting creates a record that is preserved of who accessed the network, what resources they accessed, and when they disconnected from the network.
+
+Accounting -> Logs or Logging on
+8AM - 4PM = ✓
+1AM = ?
+
+A security control is a safeguard that is employed within an enterprise to protect the CIA of information and can include the following;
+Deterrent Controls
+Preventive Controls
+Detective Controls
+Compensating Controls
+Corrective Controls
+Directive Controls
+
+DID: Defense In-Depth : Layers and layers of security.
+
+Unskilled Attackers:
+
+Individuals who want to perform attacks yet lack the technical knowledge to carry them out are sometimes called unskilled attackers.
+Easy-to-use attack tools are freely available or can be purchased at a low cost to perform sophisticated attacks.
+Unskilled attackers use these types of tools to carry out their attacks.
+Their motivation is usually data exfiltration or service disruption.
+
+Shadow IT
+
+The process of bypassing corporate approval for technology purchases is known as shadow IT.
+The employee’s motivation is often ethical, but it often weakens security.
+Organized Crime
+
+Organized crime is a close-knit group of highly centralized enterprises set up for the purpose of engaging in illegal activities.
+
+
+Insider Threats
+
+Another threat comes from a company’s own employees, contractors, and business partners, called insiders.
+Motivation could be revenge or blackmail.
+Attacks from insider threats are hard to recognize.
+
+Hacktivists
+
+Groups or individuals that are strongly motivated by ideology (for the sake of their principles or beliefs) are hacktivists.
+The types of attacks by hacktivists often involve breaking into a website and changing its contents as a means of a political statement.
+Other attacks are retaliatory;
+Hacktivists have disabled a bank’s website that didn’t allow online payments deposited into accounts belonging to groups supported by hacktivists.
+
+Nation-state Actors
+
+Governments are increasingly employing their own state-sponsored attackers for launching cyberattacks against their foes.
+These attackers are known as Nation-state Actors
+Nation-state actors are often involved in multiyear intrusion campaigns targeting highly sensitive economic, proprietary, or national security information
+A new class of attacks called advanced persistent threat (APT) use innovative attack tools that silently extract data over an extended period of time.
+
+Other Threat Actors;
+
+Competitors: Launch attack against an opponent’s system to steal classified information.
+
+Brokers: Sell their knowledge 
+
+Cyberterrorists:
+
+
+
+Threat Vectors and Attack Surfaces:
+Software supply chains have recently been the target of attackers.
+
+An alarming type of supply chain infection targets open-source software, which is software where the source code is available for anyone to freely use without restrictions.
+Threat Actors add their malicious code to an open-source project, which is then downloaded and installed by unsuspecting victims.
+
+Categories of Vulnerabilities
+
+A vulnerability is the state of being exposed to the possibility of being attacked or harmed.
+
+Cybersecurity vulnerabilities can be categorized as software, hardware, misconfigurations, and zero-day vulnerabilities.
+Software:
+Vulnerabilities are predominantly found in software, with OS software being the chief culprit.
+Attacks may include a malicious update.
+
+Zero-Day Attack
+Vulnerabilities can be exploited by attackers before anyone else even knows it exists.
+This type of vulnerability is called zero-day because it provides zero days of warning.
+Zero-Day vulnerabilities are considered extremely serious.
+Use a firewall to segment your systems that are vulnerable = perform your actions but deny access.
+
+Firewall blocks traffic based on ports.
+
+Impact of Attacks
+
+Theses impacts can be classified as;
+Data impacts
+Overall effects;
+The attack may make systems inaccessible (availability loss), which results in lost productivity (financial loss)
+Reputation, Data loss, Data exfiltration, Data breach, Identity theft.
+Data Breach VS. Data Exfiltration;
+Most DBs lead to DE
+DB = Breaching the system for some purpose.
+DE = Uploading the data for some purpose.
+Huge Data Upload = Firewall Alert = Alert 1-3 is ok, 4-5 is not = Data Exfiltration.
+
+Information Security Resources
+Regulations
+
+The process of adhering to regulations is called regulatory compliance.
+Most organizations must follow multiple regulations from different regulatory bodies.
+For Information Security, there are;
+Broadly applicable regulations
+Industry-specific regulations
+U.S. state regulations
+International regulations
+
+Benchmarks/secure configuration guides are usually distributed by hardware manufacturers and software developers.
+
+What is another name for “attack surface”?
+
+Vulnerability Exposure
+Threat Vector
+Legacy Platform
+Attack Floor
+9/2/24
+
+Social engineering is a means of eliciting information or convincing a user to take action that weakens security.
+It is almost always performed through deception and manipulation of the user.
+It is said to be accomplished using human vectors as the attack surface.
+
+Social engineering relies heavily on human psychology.
+Attackers use a variety of techniques to gain trust.
+Provide a reason
+Project confidence
+Use evasion and diversion
+Make them laugh
+
+Phishing is sending an email message or displaying a web announcement that falsely claims to be from a legitimate source in an attempt to trick the user into taking action.
+
+Variations in phishing attacks include the following;
+Spear phishing - Targeted to a certain group of people.
+Whaling - Targeting people who are the head of their departments. (CIOs, CEOs)
+Vishing - Voice call phishing.
+Smishing - Phishing based around SMS.
+
+A type of phishing attack is a business email compromise (BEC) that takes advantage of electronically making payments or transferring funds.
+
+Social engineering impersonation is masquerading as a real or fictitious character and then playing out the role of that person on a target.
+Brand Impersonation, etc.
+
+Misinformation is false or inaccurate information and disinformation is false or inaccurate information that comes from malicious intent.
+	An example of cyber disinformation is a hoax or a false warning.
+Dumpster Diving involves digging through trash receptacles to find information that can be useful in an attack.
+Google Dorking uses advanced Google search techniques to look for information that unsuspecting victims have carelessly posted on the web.
+Shoulder surfing occurs when a user casually observes someone entering secret information without drawing attention to themselves.
+
+Fencing is usually a tall, permanent structure to keep out unauthorized personnel.
+Most modern perimeter security consists of a fence equipped with other deterrents.
+
+A bollard is a short but sturdy vertical post that is used as a vehicular traffic barricade to prevent a car from “ramming” into a secure area.
+
+Human security guards who patrol and monitor restricted areas are an active security defense.
+Two security guards may be required for a higher level of protection. (Two-Person Integrity/Control)
+Often guards monitor activity captured by video surveillance cameras.
+High-end video surveillance cameras send alerts and begin recording when they detect movement or identify a suspicious object.
+Drones, called unmanned aerial vehicles (UAVs) are also being used for monitoring activity.
+
+A buffer serves as a protective barrier to provide an additional layer of security to keep intruders from entering areas but still show approved personnel.
+A mantrap is a security buffer where a user shows credentials to open the first door where their credentials can be checked before a second door that they must pass through is unlocked.
+In areas in which medium security is needed, a reception area can be used.
+In areas of low security, a generic waiting room can be used instead.
+
+
+9/5/24
+
+
+Preventing Data Leakage
+Another means of physical security applies to preventing important data from escaping.
+A Faraday cage and protected cable distribution systems can be applied.	
+
+DLP: Data Loss Prevention programs
+
+Faraday Cage;
+Electronic devices emit electromagnetic fields which can result in interference called electromagnetic interference. (EMI)
+Unauthorized persons could detect and read these electromagnetic signals.
+A Faraday cage is a metallic enclosure that prevents the entry or escape of an electromagnetic field.
+Lightweight and portable Faraday bags made of special materials can be used to shield portable devices.
+
+Protected Distribution System
+A protected distribution system (PDS) is a system of cable conduits used to protect classified information.
+
+Data Classifications
+
+Confidential - The highest level of data security.
+Private - Restricted data with a medium level of confidentiality.
+Sensitive - data that could cause catastrophic harm to the company if disclosed.
+Critical - Data classified according to availability needs; if critical data are not available, the function and mission would be severely impacted.
+Public - No risk of release.
+Restricted - Data that is not available to the public.
+
+Types of Data
+
+Regulated Data is which external stipulations are placed on it regarding who can see and use the data and in what contexts.
+Intellectual property (IP) data is an invention or a work that is the result of creativity.
+Trade secret data is enterprise data that is undisclosed.
+Legal information is general factual information about the law and the legal process.
+Financial information is data about the monetary transactions of the enterprise.
+Human-readable data is that which a person can easily read and interpret.
+Non-human-readable data is data that a device can interpret and in its native state is not readily understood by a person.
+Binary, Bar Codes, QR Codes, etc.
+
+Data Breach Consequences.
+Reputation Damage
+IP Theft
+Fines
+
+Data Protection
+
+Several general considerations about data should nbe taken into account prior to creating data controls.
+The first consideration is the data state or its condition.
+The following are three states in which it may reside:
+Data in processing
+Data in transit
+Data at rest
+
+Another consideration is where the data is located.
+Geolocation is a term encompassing all techniques that identify the data’s location.
+Data sovereignty is the country-specific requirements that apply to data.
+Data is subject to the laws of the country in which it is collected or processed.
+
+Data Security Methods
+
+Techniques to enhance the protection of data include the following:
+Data minimization; Limiting the collection of data, storage, and use of data to what is strictly necessary.
+Data masking; Concealing data elements to prevent unauthorized access to sensitive information.
+Tokenization; Replacing sensitive data with non-sensitive placeholders.
+Restrictions; Controls that limit data access based on roles and responsibilities.
+Segmentation; Dividing network resources into separate segments to control access and reduce potential attack vectors.
+
+9/9/24
+
+Steganography hides the existence of data.
+An image, audio, or video file can contain hidden messages embedded in the file.
+It is achieved by dividing data and hiding in unused portions of the file.
+A common scheme is to hide data in the file header fields that describe the file, between sections of the metadata. (data used to describe the content or structure of the actual data.) (data of the data)
+
+Cryptography is the practice of transforming (“scrambling”) information so that its meaning cannot be understood by unauthorized parties.
+One method is transposition, in which each letter of the message is rearranged.
+Another method is substitution, where one letter is substituted for another.
+
+The process of changing the original text into a scrambled message is known as encryption.
+
+The following terminology applies to cryptography
+Plaintext is unencrypted data that is input for encryption or is the output of encryption.
+Ciphertext is the scrambled and unreadable output of encryption.
+Cleartext is the unencrypted data that is not intended to be encrypted.
+
+Plaintext data is input into a cryptographic algorithm (also called a cipher) which consists of procedures based on mathematical formula used to encrypt and decrypt the data.
+
+A key is a mathematical value entered into the algorithm to produce ciphertext.
+The reverse process uses the key to decrypt the message.
+The critical factor in cryptography is that one or more elements must be kept secret at all costs.
+
+Cryptography can provide the following security protections:
+Confidentiality ensures only authorized parties can view it
+Integrity ensures information is correct and unaltered.
+Authentication ensures the sender can be verified through cryptography.
+Nonrepudiation proves that a user performed an action.
+Obfuscation is making something obscure or unclear.
+Security through obscurity is an approach in security where virtually any system can be made secure as long as outsiders are unaware of it or how it functions.
+
+Knowledge Check 3-1
+
+Layla has encrypted a document so that it can only be viewed by those who been provided the key. What protection has she given to this document?
+
+Confidentiality
+Integrity
+Authentication
+Obfuscation
+
+The three categories of cryptographic algorithms include the following;
+Hash algorithms
+Symmetric cryptographic algorithms
+Asymmetric cryptographic algorithms.
+
+A secure cryptographic algorithm that is hand-calculated is a one-time pad (OTP) that combines plaintext with a random key.
+A pad is a long sequence of random letters.
+TO decipher the message, the recipient must have a copy of the pad.
+
+A stream cipher takes on character and replaces it with another.
+
+A block cipher manipulates an entire block of plaintext at one time.
+
+A sponge function takes an input a string of any length and returns a string any requested variable length.
+
+A hash algorithm creates a unique digital fingerprint of a set of data and is commonly called hashing.
+This fingerprint, called a digest (sometimes called a message digest or hash) represents the contents.
+It is primarily used for comparison purposes.
+
+Hashing is intended to be a one way in that its digest cannot be reversed to reveal the original set of data.
+
+A hashing algorithm is considered secure if it has a fixed size, is unique, is original, and is secure. (hash cannot be reversed to determine original plaintext.
+
+The following are considered to be secure hash algorithms;
+Secure Hash Algorithm (SHA)
+RipeMD
+Whirlpool
+
+Hashing is often used as a check to verify that the original contents of an item have not been changed.
+
+Symmetric Cryptographic Algorithms use the same key to encrypt and decrypt data.
+It is also called private key cryptography because the key is kept private between the sender and the recipient.
+
+Some strong SCA’s include;
+Advanced Encryption Standard (AES)
+Blowfish and Twofish
+
+
+The primary weakness of symmetric algorithms is that distributing and maintaining a secure key among multiple users poses challenges.
+Asymmetric cryptographic algorithms use two mathematically related keys known as the public key and the private key.
+It is also known as public key cryptography.
+The public key is available to everyone and is freely distributed.
+The private key is known only to the individual to whom it belongs.
+
+The following are some important principles regarding asymmetric cryptography:
+Key pairs
+Public key
+Private key
+Both directions - keys can work in both directions.
+
+RSA asymmetric algorithm was published in 1977.
+It multiplies two large prime numbers.
+The basis of RSA encryption security is factoring.
+
+With elliptic curve cryptography (ECC), users share one elliptic curve and one point on the curve.
+It uses less computing power than prime number-basd  asymmetric cryptography because the key sizes are smaller.
+All modern OSs and web browsers rely on ECC.
+
+Digital Signature Algorithm (DSA) creates a digital signature which can do the following:
+Verify the sender, prevent the sender from disowning the message, and prove message integrity.
+
+Key Exchange
+There are different solutions for a key exchange that occurs within the normal communications channel (in-band) of cryptography.
+Diffie-Hellman (DH), Diffie-Hellman Ephemeral (DHE), Elliptic Curve Diffie-Hellman (ECDH), and Perfect Forward Secrecy.
+
+Knowledge Check Activity 3-2
+
+Which algorithm uses the same key to both encrypt and decrypt data?
+
+Asymmetric cryptographic algorithm
+Hashing algorithm
+Pairwise keypair algorithm
+Symmetric cryptographic algorithm
+
+File and File System Cryptography
+Encryption software can be used to encrypt or decrypt files one-by-one (file level encryption)
+Protecting groups of files can take advantage of the OS’s file system.
+Third-party software tools available for encryption include GNU Privacy Guard (GnuPG), AxCrypt, Folder Lock, and VeraCrypt.
+Microsoft Windows Encrypting File System (EFS) is a cryptography system for Windows that is tightly integrated with the file system.
+Encryption and decryption are transparent to the user.
+
+Encryption through Software
+
+Disk Encryption
+Full-disk encryption (FDE) protects all data on a hard drive.
+An example; BitLocker drive encryption software that is included in Microsoft Windows.
+BitLocker encrypts the entire disk, including the Windows Registry.
+Volume-level encryption protects a volume, which is a section of a drive that is accessible by a user and has a file system associated with it.
+
+Database Encryption
+Database Encryption occurs in one of two ways;
+The plug-in method requires attaching an encryption module onto the DBMS.
+Transparent data encryption (TDE) executes encryption and decryption within the database engine itself.
+TDE does not require any additional packages or code modification of the database, engine, or DBMS and is easier to manage.
+
+Hardware Encryption
+
+Cryptography can be embedded in hardware, which provides a higher degree of security.
+It can be applied to USB devices and standard hard drives.
+
+Cryptographic features can be built into the hardware of a USB device which allows for all data written to be automatically encrypted.
+
+Some hardware-based USBs allow administrators to remotely prohibit accessing the data, lock out a user, or even instruct the drive to initiate a self-destruct sequence to destroy all data.
+
+Self-encrypting drives (SEDs) are drives that can protect all data written to them.
+The drive and host device perform the authentication process during initial power up.
+If authentication fails, the drive can be configured to deny access or even delete encryption keys so all data is permanently unreadable.
+
+A hardware security model (HSM) is a removable external cryptographic device that includes an onboard key generator and key storage facility.
+It performs accelerated symmetric and asymmetric encryption.
+
+The Trusted Platform Module (TPM) is an international standard for cryptoprocessors that provides cryptographic services.
+
+A TPM includes a random number generator and full support for asymmetric encryption and can also generate public private keys.
+On Apple and Android devices it is called a secure enclave.
+
+Attacks on Cryptography
+
+A collision attack is an attempt to find two input strings of a has function that produce the same result.
+When two files have the same digest this is known as a collision.
+
+
+Knowledge Check Activity 3-3
+
+Which type of encryption would protect all data on a hard drive, including the installed OS?
+
+FDE
+SSED
+TXPM
+HRHS
+
+
+Malware Attacks
+
+Malware is a word that describes software designed to interfere with a computer’s normal functions and can be used to commit an unwanted and harmful action.
+One attempt at classifying the diverse types of malware can be to examine the primary action that the malware performs, such as kidnap, eavesdrop, masquerade, and launch.
+
+Kidnap
+
+Ransomware is malicious software designed to extort money from victims in exchange for their endpoint device to be restored to its normal working state.
+
+Blocking ransomware blocks the user from using their computer in a normal fashion.
+The ransomware infects the computer and then manipulates its OS in such a way as to block all normal access to the device.
+
+Locking ransomware encrypts some or all of the files on the device so they cannot be opened.
+
+Attackers have also encrypted all files on any network or storage device that is connected to a device.
+
+Attackers may also publicly release the stolen information.
+
+Ransomware is considered to be the most serious malware threat for the following reasons;
+Low barrier to entry
+Pervasive attacks
+High impact
+
+Eavesdrop
+
+Two types of eavesdropping malware are spyware and keyloggers.
+
+A keylogger silently captures and stores each keystroke that a user types on the computer’s keyboard
+The threat actor can then search the captured text for any useful information such as passwords, credit card numbers, or personal information.
+A keylogger can be a software program or a small hardware device.
+
+Spyware is tracking software that is deployed without the consent or control of the user.
+
+Masquerade
+
+Some malware can hide its true intentions.
+
+A computer Trojan is an executable program that masquerades as performing a benign activity but also does something malicious.
+
+A remote access Trojan (RAT) has the basic functionality of a Trojan but also gives the threat agent unauthorized remote access to the victim’s computer by using specially configured communication protocols.
+This creates an opening to the victim's computer allowing the threat agent unrestricted access.
+
+Launch
+
+Malware that infects a computer to launch attacks on other computers includes a virus, worm, bloatware, and bot.
+
+There are two types of viruses: a file-based virus and a fileless virus.
+A file-based virus is malicious code that is attached to a file that reproduces itself on the same computer without any human intervention.
+The virus first unloads a payload to perform a malicious action, then the virus replicates itself by inserting its code into another file (on the same computer)
+
+A fileless virus does not attack itself to a file but instead takes advantage of native services and processes that are part of the OS to avoid detection and carry out its attack.
+It does not infect a file, instead the code is loaded directly in the computer’s random access memory (RAM).
+
+Advantages of a fileless virus over a file-based virus include the following:
+Easy to infect, extensive control, persistent, difficult to detect, difficult to defend against.
+
+A worm is a malicious program that uses a computer network to replicate. (sometimes called a network virus)
+It is designed to enter a computer through the network and then take advantage of a vulnerability in an application or an OS on the host computer.
+
+Actions that worms have performed include deleting files on the computer or allowing the computer to be remotely controlled by an attacker.
+
+Bloatware is software that is installed on a device without the user requesting it.
+It could contain malware or it could become a platform for other malware to exploit if the bloatware contains a vulnerability.
+
+A category of bloatware is software that comes preinstalled on a new device.
+
+Another category is software that a user does not intend to install but is installed as the result of overlooking the default installation options.
+
+Another type of malware allows the infected computer to be placed under the remote control of an attacker for the purpose of launching attacks.
+The infected robot computer is known as a bot or zombie.
+When hundreds, thousands, or even millions of bot computers are gathered into a logical computer network, they create a botnet under the control of a bot herder.
+
+Infected bot computers receive instructions through a command and control (C&C) structure from the bot herders.
+
+Sidestep
+
+A logic bomb is computer code that is typically added to a legitimate program but lies dormant and evades detection until a specific logical event triggers it.
+
+A rootkit is malware that can hide its presence and the presence of other malware on the device.
+It does this by accessing “lower layers” of the OS to make alterations.
+
+A backdoor gives access to a computer, program, or service that circumvents any normal security protections.
+
+Indicators of Compromise (IoC)
+Indicators of Attacks (IoA)
+
+Account Lockout: A user account that is inaccessible through a normal login attempt can be an indication the account has been taken over by an attacker and is locking out a legitimate user.
+Concurrent Session Usage: An indicator of attack in which both a legitimate user and attacker are logged into the same account.
+Blocked Content: Data that is no longer accessible can be an IoA.
+Impossible Travel: Impossible Travel is accessing a resource that i snot possible due to geography. For example; a user who checks their email from New York and then downloads a file from Los Angeles five minutes later is an example of impossible travel.
+Resource Consumption: System resources such as memory or processing capabilities  that are suddenly depleted could indicate an attack.
+Resource Inaccessibility: A large-scale attack can block system resources from being accessed.
+Out-of-Cycle Logging: Logo records that do not correspond to actual events that have occurred can be an IoA.
+Published/Documented: Evidence from external sources of current attacks can be used to identify an attack.
+Missing Logs: Log files that have mysteriously been deleted is an indication of an ongoing attack taking place.
+
+Knowledge Check Activity 5-1
+
+Finn’s team leader has just texted him that an employee, who violated company policy by bringing in a file on a USB flash drive, has just reported that their computer is infected with locking ransomware. Why would Finn consider this a serious situation?
+
+It sets a precedent by encouraging other employees to violate company policy.
+It can encrypt all files on any network that is connected to the employee’s computer.
+The organization may be forced to pay up to $500 for the ransom.
+The employee would have to wait at least an hour before their computer could be restored.
+
+Application Vulnerabilities and Attacks
+
+Application attacks look for vulnerabilities in the application or manipulate the application in order to compromise it.
+
+Application attacks frequently result in privilege escalation, which allows the attacker to gain illicit access to elevated rights or privileges beyond what is entitled for a user.
+
+A common type of attack is an application attack directed at programs running on Internet web servers, known as web-based attacks.
+
+A web server provides services that are implemented as “web applications” through software applications running on the server.
+
+Web-based attacks frequently result in directory traversal.
+This type of attack takes advantage of a vulnerability so that a user can move from the root directory to other restricted directories.
+
+In a cross-site scripting (XSS) attack, a website that accepts user input without validating it and uses that input in a response, can be exploited.
+
+An attacker can take advantage in an XSS attack by tricking a valid website into feeding a malicious script to another user’s web browser.
+
+One of the most common injection attacks (SQL injection) inserts statements to manipulate a database server.
+SQL stands for Structured Query Language
+
+By entering crafted SQL statements as user input, information from the database can be extracted or the existing can be manipulated.
+
+Knowledge Check Activity 5-2
+
+Which of the following attacks is based on a website accepting user input without sanitizing it?
+RSS
+XSS
+iSQL
+SSXRS
+
+Protection Endpoints
+
+Protection on computer endpoints can be accomplished through software installed on the endpoint, such as the following;
+Antivirus, Web Browser protections, and Monitoring and Response systems.
+
+Antivirus (AV) software can examine a computer for file-based virus infections and monitor computer activity and scan new documents that might contain a virus.
+Log files created by AV products can provide info regarding attacks.
+Older AV products use signature-based monitoring, called static analysis.
+A newer approach to AV is heuristic monitoring, called dynamic analysis.
+
+Web browsers offer the following security on endpoint computers;
+Secure cookies are sent to a web server with an encrypted request over the secure HTTPS protocol.
+This prevents an unauthorized person from intercepting a cookie that is being transmitted between the browser and the web server.
+HTTP Response Headers are headers that tell the browser how to behave while communicating with the website.
+There are three types of monitoring and response systems for endpoint computers;
+Host Intrusion Detection Systems (HIDS) is a software-based application that runs on an endpoint computer that can detect an attack has occurred. 
+Host Intrusion Prevention (HIPS) monitors endpoint activity to immediately block a malicious attack by following specific rules.
+Endpoint Detection and Response (EDR) tools are considered more robust than HIDS and HIPS.
+
+
+Endpoint detection and response (EDR) tools can aggregate data from multiple endpoint computers to a centralized database so that security professionals can further investigate and gain a better picture of events.
+
+EDR tools can perform more sophisticated analytics that identify patterns and detect anomalies.
+This can help detect unusual or unrecognized activities by performing baseline comparisons of normal behavior.
+
+Hardening Endpoints;
+
+Hardening endpoints involves patch management and OS protections.
+
+Effective patch management involves two types of patch management tools to administer patches.
+Patch distribution using automated patch management tools.
+Patch reception in Microsoft Windows 11 can be delayed from one to five weeks.
+After that, the updates will resume.
+Users can set a time range when the computer will restart after an update has been installed.
+
+Protections at the OS level include the following;
+Disabling unnecessary ports and protocols.
+Application allow list - a list of approved applications to run on the OS so that any item not approved will not function.
+Sandbox - a “container” in which an application can be run so that it does not impact the underlying OS.
+
+Knowledge Check Activity 5-3
+
+Which of the following is NOT correct about a secure cookie?
+It is a means of protection on a web browser.
+A secure cookie is only sent to the server with an encrypted request.
+It uses the HTTPS protocol.
+It prevents an unauthorized person from intercepting a cookie that is being transmitted.
+
+Types of mobile devices include the following:
+Tablets are portable computing devices that generally lack a built-in keyboard or mouse.
+Smartphones have all the tools of a feature phone plus an OS that allows it to run apps and access the internet.
+Wearables are devices that can be worn by the user instead of carried.
+The most common of these devices is the smart watch.
+Portable computers are devices that closely mirror the functionality of desktop computers.
+They are smaller, self-contained devices that can easily be transported from one location to another while running on battery power.
+A web-based computer contains a limited version of an OS and a web browser with an integrated media player.
+
+Mobile Device Connectivity Methods
+
+The following are different connectivity methods used to connect mobile devices to networks;
+Cellular - coverage area for a cellular telephone network is divided into cells.
+Transmitters are connected through a mobile telecommunications switching office (MTSO) that controls all of the transmitters in the cellular network.
+Wi-Fi - a wireless local area network (WLAN) is designed to replace or supplement a wired local area network (LAN).
+Bluetooth - uses short-range radio frequency transmissions and provides rapid device pairings.
+USB connections - different types and sizes of UNiversal Serial Bus (USB) connectors on mobile devices can be used for data transfer between devices.
+
+Enterprise Deployment Models:
+Bring your own device (BYOD)
+Corporate owned, personally enabled (COPE)
+Choose your own device (CYOD)
+Virtual desktop infrastructure (VDI)
+Corporate owned
+
+Benefits of the BYOD, COPE, and CYOD models for the enterprise;
+Management Flexibility
+Less Oversight
+Cost Savings
+Cost Savings
+Simplified IT Infrastructure
+Reduced Internal Service
+Increased Employee Performance
+
+Benefits of the BYOD, COPE, and CYOD models for the user;
+Choice of Device
+Choice of Carrier
+Convenience
+
+Mobile Device Risks
+The increasing reliance of businesses on mobile devices means that employees must have access to sensitive data.
+This has heightened the interest of threat actors toward mobile devices.
+There are several security risks associated with using mobile devices, including the following:
+Mobile device vulnerabilities, connection vulnerabilities, and access untrusted content.
+Physical Security - mobile devices are frequently lost or stolen.
+Limited Updates - security patches and updates for mobile OSs are distributed through firmware over-the-air (OTA) updates
+Location Tracking - mobile devices using geolocation are at increased risk of targeted physical attacks.
+A related risk is GPS tagging.
+Unauthorized recording - by infecting a device with malware, a threat actor can spy on an unsuspecting victim and record conversations or videos.
+
+Connection Vulnerabilities
+
+Tethering - A mobile device with an active internet connection can be used to share that connection with other mobile devices through Bluetooth or Wi-Fi.
+
+USB On-the-Go (OTG) - An OTG mobile device with a USB connection can function as either a host (to which other devices may be connected such as a USB flash drive) for external media access or as a peripheral (such as a mass storage device) to another host.
+
+Malicious USB Cable - A USB cable could be embedded with a Wi-Fi controller that can receive commands from a nearby device to send malicious commands to the connected mobile device.
+
+Hotspots - A hotspot is a location where users can access the internet with a wireless signal.
+
+Users can circumvent the built-in installation limitation on their smartphone (called jailbreaking on Apple iOS or rooting on Android devices) to download from an unofficial third-party app store (called sideloading)
+
+Untrusted content can invade mobile devices through SMS, MMS, and RCS text messaging.
+
+Mobile devices can access untrusted content using QR codes.
+An attacker can create an advertisement listing a reputable website but include a QR code that contains a malicious URL.
+
+Protecting Mobile Devices;
+
+The following configurations should be considered:
+Use Strong Authentication - verifying the authentic user of a device involves requiring a strong passcode and restricting unauthorized users with a screen lock.
+Options include using:
+A passcode
+A pin
+A fingerprint or facial recognition
+A pattern connecting dots to unlock the device
+Segmentation separates business data from personal data on mobile devices.
+Users can apply containerization, or separating storage into business and personal containers.
+It helps companies avoid data ownership privacy issues and legal concerns regarding a user’s personal data stored on the device.
+Enable Loss of Theft Services.
+Several security features can be used to locate a lost or stolen device.
+If a lost or stolen device cannot be located, it may be necessary to perform a remote wipe.
+
+Security Features;
+
+Alarm - The device can generate an alarm even if it is on mute.
+
+Last Known Location - If the battery is charged to less than a specific percentage, the device’s last known location can be indicated on an online map.
+
+Locate - The current location of the device can be pinpointed on a map through the device’s GPS.
+
+Remote Lockout - The mobile device can be remotely locked and a custom message sent that is displayed on the login screen.
+
+Thief Picture - Thieves who enter an incorrect passcode three times will have their picture taken through the device’s on-board camera and emailed to the owner.
+
+Mobile Device Management (MDM) tools allow a device to be managed remotely by an organization.
+
+Mobile Application Management (MAM) covers application management, which comprises the tools and services responsible for distributing and controlling access to apps.
+
+Mobile Content Management (MCM) supports the creation and editing and modification of digital content by multiple employees.
+
+Unified Endpoint Management (UEM) provides capabilities for managing and securing mobile devices, applications, and content.
+
+Knowledge Check Activity 6-1
+
+Ozan has received a phone call from his supervisor that a new employee has attempted to download and install an unapproved app that allows her to circumvent the built-in limitation on her Android smartphone. What is this called?
+
+Rooting
+Sideloading
+Jailbreaking
+Ducking
+
+
+Embedded Systems and Specialized Devices
+
+Computing capabilities can be integrated into appliances and other devices.
+An embedded system is computer hardware and software contained within a larger system designed for a specific function.
+Protection of these devices needs to be considered.
+
+Internet of Things (IoT) is connecting any device to the internet for the purpose of sending and receiving data to be acted upon.
+IoT devices include wearable technology as well as every home automation item such as thermostats, coffee makers, tire sensors, slow cookers, keyless entry systems, washing machines, electric toothbrushes, headphones and light bulbs.
+It is estimated that in 2022, the average number of connected devices per household was 22.
+
+Executable Files Attack: Trick the vulnerable application into modifying or creating executable files on the system.
+Prevent the application from creating or modifying executable files for its proper function. (Defense)
+System Tampering: Use the vulnerable application to modify special sensitive areas of the OS (Microsoft Windows registry keys, system startup files, etc.) and take advantage of those modifications.
+Do not allow applications to modify special areas of the OS. (Defense)
+Process Spawning Control: Trick the vulnerable application into spawning executable files on the system.
+Take away the process spawning ability from the application.
+
+Several coding techniques should be used to create secure applications and limit data exposure or disclosing sensitive data to attackers.
+
+These techniques include:
+Determining how encryption will be implemented.
+Ensuring that memory management is handled correctly so as not to introduce memory vulnerabilities.
+
+Code Testing:
+
+Testing is one of the most important steps in SecDevOps
+
+Testing should be performed during the implementation and verification phases of a software development process.
+
+Testing involves static code analysis and dynamic code analysis.
+
+Static Code Analysis;
+Static Code Analysis are tests run before the source code is even compiled and may be accompanied by manual peer reviews.
+
+Dynamic Code Analysis;
+Security testing performed after the source code is compiled is called dynamic code analysis or runtime verification.
+Fuzzing is used by dynamic code analysis tools and provides random input to a program in an attempt to trigger exceptions.
+Exceptions could include memory corruption, program crashes, or security breaches.
+
+Knowledge Check Activity 6-3
+
+What is another name for runtime verification?
+Static code analysis
+Dynamic code analysis
+Fuzzing
+Weighted code analysis
+
+
