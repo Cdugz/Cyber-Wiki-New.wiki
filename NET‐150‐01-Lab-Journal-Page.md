@@ -67,3 +67,10 @@ LAB 5-1
 - After doing that I changed the switch to a hub.
 - Deliverable 5: What was different about the sniffer information when it was connected to a hub? 3 points The information was a lot less cluttered and was more filtered even though I didn’t have a filter on. It was a single ARP request followed by four ICMP replies, rather than the same ARP and ICMPs inside a sea of other protocols.
 
+LAB 6-2
+- Opened packet tracer and set up the lab according to the video, using six computers, three switches, and three routers.
+ - Configured the IPs according to the video.
+ - Then pinged the computers labeled Skiff1 and SkiffLast from both computers labeled Joyce1 and Joyce Last and captured a screenshot.
+- Attempted to ping SkiffLast from computer FosterLast but had issues with the IP and couldn't figure it out, after spending about an hour going through troubleshooting.
+
+
