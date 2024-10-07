@@ -796,4 +796,102 @@ Dynamic code analysis
 Fuzzing
 Weighted code analysis
 
+Types of Authentication Credentials;
+- Somewhere you are
+- Something you are
+- Something you have
+- Someone you know
+- Something you exhibit
+- Something you can do
+- Something you know
+
+Passwords are the most common type of IAM authentication.
+
+Passwords provide weak protection and are constantly under attack.
+
+Password Weaknesses;
+- Weakness of passwords linked to human memory.
+- Long, complex passwords are most effective.
+- Users must remember passwords for many different accounts.
+- Each account password should be unique.
+- Many security policies mandate that passwords must expire.
+
+In a brute force attack, every possible combination of letters, numbers, and characters is combined to attempt to determine the user's password.
+
+A password spraying attack selects one or a few common passwords and then enters the same password when trying to login to several user accounts.
+
+Attackers work to steal the file of password digests.
+- They can also load that file onto their own computers and then use a sophisticated password cracker, which is software designed to break passwords.
+
+An offline brute force attack uses a stolen digest file.
+- The attacker then uses password cracking software to create candidate digests of every possible combination of letters, numbers, and characters that are then matched against those in a stolen digest file.
+
+In a dictionary attack, the attacker creates digests of common dictionary words and compares against a stolen digest file.
+
+Credential stuffing occurs when an attacker injects stolen username and password credentials across multiple websites.
+
+The most common items used for "something you have" authentication are tokens, security keys, and smart cards.
+
+A token is a type of object that can be hardware or software.
+- One type of hardware token is than displays a dynamic value called a one-time password (OTP)
+- A software OTP is generated through an app on a user's smartphone.
+
+Multifactor authentication (MFA) is a type of authentication where a user is using more than one type of authentication credential.
+- Example: what a user knows and what a user has could be used together for authentication.
+
+A more secure option is using a dedicated token key, known as a security key.
+
+One feature of security keys is attestation, which is a key pair that is "burned" into the security key during manufacturing time and is specific to a device model.
+
+A smart card is a credit-card-sized plastic card that can hold information to be used as part of the authentication process.
+- A smart card standard covering all U.S. government employees is called the Persona Identity Verification (PIV) standard.
+
+Physiological biometrics uses a person's unique physical characteristics for authentication.
+- Several unique characteristics of a person's body can be used to authenticate.
+
+Specialized Biometric Scanners
+- A retinal scanner uses the human retina as a biometric identifier.
+- It maps the unique patterns of the retina by directing a beam of low-energy infrared light (IR) into a person's eye.
+
+The following are two basic types of fingerprint scanners;
+- A static fingerprint scanner takes a picture and compares it with the image on file.
+- A dynamic fingerprint scanner uses a small slit or opening.
+
+Other human characteristics that can be used for authentication include:
+- A person's vein can be identified through a vein-scanning tablet.
+- A person's gait or manner of walking.
+
+Voice recognition uses a standard computer microphone to identify users based on the unique characteristics of a person's voice.
+
+- An iris scanner uses a standard webcam to identify the unique characteristics of the iris.
+- Facial recognition uses landmarks called nodal points on human faces for authentication.
+
+Biometric Disadvantages
+- The cost of specialized hardware scanning devices.
+- Readers have some amount of error.
+- Biometric systems can be "tricked".
+- A final concern with biometrics is the efficacy rate.
+
+Cognitive biometrics relates to perception, though process, and understanding of the user.
+- It is considered easier for the user to remember because it is based on user's life experiences.
+- Cognitive biometrics is also called knowledge-based authentication.
+Picture Password was introduced by Microsoft for Windows 10 touch-enabled devices.
+- Users select a picture to use for which there should be at least 10 "points of interest" that could serve as "landmarks" or places to touch.
+
+Behavioral biometrics is authenticated by normal actions the user performs.
+
+A type of behavioral biometrics is keystroke dynamics, which recognizes a user's typing rhythm.
+- Keystroke dynamics uses the following unique typing variables.
+- Dwell time, which is the time it takes to press and release a key.
+- Flight time is the time between keystrokes.
+
+Keystroke dynamics holds a great amount of potential because it requires no specialized hardware.
+
+Knowledge Check Activity 7-1
+
+Amahle is researching elements that can prove authenticity. Which of the following is based on unique biological characteristics?
+- A. Something you exhibit.
+- B. Something you have.
+- C. Something you are. (answer)
+- D. Something about you.
 
