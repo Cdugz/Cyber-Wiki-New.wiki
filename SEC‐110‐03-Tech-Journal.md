@@ -895,3 +895,81 @@ Amahle is researching elements that can prove authenticity. Which of the followi
 - C. Something you are. (answer)
 - D. Something about you.
 
+Password best practices include the following:
+- Default passwords should be changed.
+- Password reuse should be prohibited.
+- Password expiration should not be utilized.
+- Password age should be set to at least 1.
+- Provisioning (initially setting up user accounts) should include policies that address password best practices.
+- De-provisioning should have policies such as suspending accounts when an employee leaves an organization.
+
+Single-Sign On
+- Identify management is using a single authentication credential shared across multiple networks.
+- Federation (sometimes called federated identity management or FIM) when networks are owned by different organizations.
+- Single sign-on (SSO) uses one authentication credential to access multiple accounts or applications.
+Technologies for SSO include Security Assertion Markup Language (SAML) and Lightweight Directory Access Protocol (LDAP)
+
+Security Assertion Markup Language (SAML) is an XML standard that allows secure web domains to exchange user authentication and authorization data.
+- SAML allows a user's login credentials to be stored with a single identity provider instead of being stored on each web service provider's server.
+
+Lightweight Directory Access Protocol (LDAP) makes it possible for almost any application to obtain directory information.
+- Developers use LDAP to allow SSO if a single login were to grant access to all databases, apps, and devices on that server.
+
+OAuth (Open Authorization): Open-source federation framework.
+- OAuth 2.0 is a framework to support the development of authorization protocols.
+
+OpenID: Open standard decentralized authentication protocol.
+- Authentication protocol that can be used in OAuth 2.0 as a standard means to obtain a user identity.
+
+Shibboleth: Open-source software package for designing SSO.
+- Uses federation standards to provide SSO and exchange attributes.
+
+Passkeys refer to various methods for storing authenticating information in hardware.
+
+Passkeys do not rely on passwords.
+- They combine multiple authentication factors into a single package that is managed by the device's OS.
+
+Passkeys are also "discoverable", which means an enrolled device can automatically push a passkey through an encrypted tunnel to another device that is attempting to sign in.
+
+An access control scheme is a predefined framework, embedded in the software and hardware, that administrators can use for controlling access.
+
+The Discretionary Access Control (DAC) scheme is the least restrictive, where every object has an owner, who has total control over that object.
+
+Two weaknesses of DAC include the following;
+- DAC relies on decisions by the user to set security.
+- Permission will be inherited by any programs the subject executes.
+
+Mandatory Access Control (MAC) assigns users' access controls strictly according to the custodian's desires.
+
+The following are two key elements to MAC;
+- Labels: Every entity is assigned a classification label.
+- Levels: A hierarchy based on the labels is used for objects and subjects.
+
+Microsoft Windows uses Mandatory Integrity Control (MAC) that ensures data integrity by controlling access using a security identifier (SID).
+
+Role-Based Access Control (RBAC) is based on a user's job function within an organization.
+- The RBAC scheme assigns permissions to particular roles and then assigns users to those roles.
+
+Rule-Based Access Control is used for managing user access to one or more systems, where business changes may change access rules.
+
+Attribute-Based Access Control (ABAC) uses more flexible policies that can combine attributes.
+
+![image](https://github.com/user-attachments/assets/fa34d48d-3dce-46b0-a033-68a1aadbcf5f)
+
+An access control list (ACL) is a set of permissions (authorizations) that is attached to an object.
+- The list specifies who are allowed to access an object and what operations they can perform on it.
+
+ACLs provide filesystem permissions for protecting files managed by the OS.
+
+Some disadvantages of ACLs include inefficiency and difficulty in managing in an enterprise setting.
+
+Knowledge Check Activity 7-2
+
+Which access control scheme uses flexible policies that can combine attributes?
+- A. ABAC
+- B. RB-RBAC
+- C. MAC
+- D. DAC
+
+Answer: ABAC
+
