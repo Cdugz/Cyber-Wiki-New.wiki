@@ -973,3 +973,85 @@ Which access control scheme uses flexible policies that can combine attributes?
 
 Answer: ABAC
 
+An on-path attack occurs when a threat actor positions themself in the middle between two communicating users or devices.
+
+The following are advantages of an on-path attack:
+- It can occur without the two targets knowing that an attacker is present.
+- It gives the attacker flexibility because they can either eavesdrop to gather valuable information or they can modify the message before sending it on to the recipient.
+
+In a man-in-the-middle (MITM, a threat actor is positioned into a communication between two parties.
+- The goal of an MITM attack is to eavesdrop on the conversation or impersonate one of the parties.
+
+A typical MITM attack has the following two phases:
+- The first phase is intercepting the traffic.
+- The second phase is to decrypt the transmissions.
+
+A man-in-the-browser (MITB) attack intercepts communication between parties to steal or manipulate the data.
+- It occurs between a browser and the underlying computer.
+
+A MITB attack usually begins with a Trojan infecting the computer and installing an "extension" into the browser configuration.
+- When the browser is launched the extension is activated and waits for a specific webpage in which a user enters information such as account numbers and passwords for a financial institution.
+- When users click "submit" the extension captures all the data from the fields on the form.
+
+Domain Name System (DNS) is a hierarchical name system for matching computer names and IP addresses.
+- A DNS-based attack substitutes a DNS address so that the computer is silently redirected to a different device.
+- A successful DNS attack as two consequences:
+- URL redirection
+- Domain reputation
+- Attacks using DNS include DNS poisoning and DNS hijacking.
+
+DNS poisoning modifies a local host file on a device to point to a different domain.
+- Threat actors will add a single entry that directs the computer to a DNS server that is under the control of the attackers.
+
+DNS hijacking is intended to infect an external DNS server with IP addresses that point to malicious sites.
+- DNS hijacking has the advantage of redirecting all users accessing the server.
+- Attackers attempt to exploit a protocol flaw and convince the authentic DNS server to accept fraudulent DNS entries sent from the attackers' DNS server.
+
+A denial of service (DoS) attack is a deliberate attempt to prevent authorized users from accessing a system by overwhelming it with requests.
+
+Most DoS attacks today are distributed denial of service (DDoS), which uses hundreds or thousands of devices flooding the server with requests.
+
+The devices participating in a DDoS attack are infected and controlled by threat actors so that users are completely unaware that their endpoints are part of a DDoS attack.
+
+There are two means by which attackers can generate data to overwhelm a system:
+- Use large numbers of compromised devices, each sending bogus requests.
+- Use amplified attacks (reflection attacks) where threat actors attack attack a misconfigured Internet device or service in such a way that causes the device or service to reflect and generate an even larger payload at the ultimate target.
+
+Some network attacks come form malicious software code and scripts.
+
+PowerShell is a task automation and configuration management framework from Microsoft
+- Administrative tasks are performed by cmdlets, which are specialized .NET classes that implement a specific operation.
+- PowerShell allows attackers to inject code form the PowerShell environment into other processes without first storing any malicious code on the hard disk.
+
+Visual Basic for Applications (VBA) is an event-driven Microsoft programming language.
+
+VBA allows developers and users to automate processes that normally would take multiple steps or levels of steps.
+
+VBA is most often used to create macros, which are used to automate complex tasks or a repeated series of tasks.
+- Macros date back to the late 1990s, but continue to be a key attack vector.
+
+Python is a programming language that can run on several OS platforms.
+
+Best practices to follow when using Python:
+- Use the latest version.
+- Stay current on vulnerabilities.
+- Be careful when formatting strings.
+- Download only vetted Python libraries.
+
+Bash is the command language interpreter for the Linux/UNIX OS.
+
+Bash scripting is using Bash to create a script.
+
+Exploits have taken advantage of the vulnerabilities in Bash.
+- For example, one vulnerability allowed attackers to remotely attach a malicious executable file to a variable that is executed when Bash is invoked.
+
+Two common attacks involving spoofing MAC addresses are MAC cloning and MAC flooding.
+- In a MAC cloning attack, threat actors discover a valid MAC address of a device connected to a switch and spoof the MAC address on their own device and the switch changes its MAC address table to reflect the MAC address with the port to which the attacker's device is connected.
+- In a MAC flooding attack, a threat actor overflows the switch with Ethernet packets that have been spoofed so that every packet contains a different source MAC address.
+
+A credential relay attack attempts to steal authentication credentials and then use them to access a system.
+
+Attackers intercept digests of user passwords as they are being transmitted and then relay the clients' credentials to impersonate the user.
+
+
+
