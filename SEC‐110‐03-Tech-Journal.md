@@ -1053,5 +1053,107 @@ A credential relay attack attempts to steal authentication credentials and then 
 
 Attackers intercept digests of user passwords as they are being transmitted and then relay the clients' credentials to impersonate the user.
 
+Monitoring involves examining network traffic, activity, transactions, or behavior to detect security-related anomalies.
+
+Anomaly monitoring is designed for detecting statistical anomalies.
+- A secure baseline of normal activities is compiled so if there is a deviation from the baseline, an alarm is raised.
+
+Signature-based monitoring examines network traffic, activity, transactions, or behavior to look for well-known patterns to compare these activities against a predefined signature.
+
+Behavior-based monitoring uses the "normal" processes and actions as the standard.
+- It continuously analyzes the behavior of processes and programs on a system and alerts the user if it detects any abnormal actions.
+
+Heuristic monitoring is founded on experience-based techniques and attempts to answer the question; "Will this do something harmful if it is allowed to execute?"
+
+Monitoring Activities:
+
+Scanning;
+- A frequent and ongoing process, often automated, that continuously searches for evidence of an attack.
+
+Reporting;
+- Generating documentation on the results of monitoring activities.
+
+Quarantine; 
+- Isolating systems that have been compromised.
+
+Alerting;
+- Detecting and notifying operators about meaningful events that may denote an attack.
+
+Alert Tuning;
+- "Tweaking" the altering function to weed out false positives.
+
+Archiving;
+- Retaining historical documents and records of monitoring.
+
+Tools for Monitoring and Alerting;
+
+Collecting and analyzing data packets that cross a network can provide valuable information.
+
+Packet analysis typically examines the entire contents of the packet, which can be used extensively for security.
+
+Wireshark is a popular GUI packet capture and analysis tool.
+
+Tcpdump is a command-line packet analyzer.
+
+Tcpreplay is a tool for editing packets and then "replaying" the packets back onto the network to observe their behavior.
+
+Flow analysis (network traffic analysis) is the process of monitoring the network's devices and sounding an alert if it exceeds a baseline.
+
+Flow analysis for information security is different from traditional network traffic flow for several reasons:
+- Eliminates monitoring agents.
+- Uses deep packet inspection.
+- Provides richer information.
+
+NetFlow is a session sampling protocol that collects IP network traffic.
+
+Data loss prevention (DLP) is a system of security tools used to recognize and identify data that is critical to the organization and ensure it is protected.
+
+Most DLP systems use content inspection, which is a security analysis of the transaction within its approved context.
+
+Administrators create DLP rules, which are uploaded to a DLP server.
+
+If a policy violation is detected by a DLP agent, it is reported back to the DLP server.
+
+The Simple Network Management Protocol (SNMP) is a protocol used to remotely monitor, manage, and configure devices on the network.
+- An SNMP trap is a type of PDU that sends an unsolicited message to the manager about critical events in the managed device.
+
+Log aggregation enables security personnel to gather events from disparate sources into a single entity so that it can be searched and analyzed.
+
+Security Content Automation Protocols (SCAP) can help automate vulnerability management and determine whether the enterprise is compliant with required policies.
+
+A Security Information and Event Management (SEIM) product consolidates real-time security monitoring and management of security information with analysis and reporting of security events.
+
+A SEIM typically has the following features;
+- Aggregation
+- Correlation
+- Automated alerting and triggers
+- Time synchronization
+- Event duplication and logs
+
+A security orchestration, automation, and response (SOAR) product is similar to a SIEM in that it is designed to help security teams manage and respond to a high number of security warnings and alarms.
+
+SOARs take it a step further by combining more comprehensive data gathering and analytics in order to automate incident response.
+
+Knowledge Check Activity 8-2
+
+Which type of monitoring methodology looks for statistical deviations from a baseline?
+A. Behavioral monitoring
+B. Signature-based monitoring
+C. Anomaly monitoring
+D. Heuristic monitoring
+
+Answer: C. Anomaly monitoring
+
+Email Threats
+
+Threats related to email include the following:
+- Malicious payload
+- Embedded links
+- Impersonation
+- Forwarding
+
+
+
+
 
 
