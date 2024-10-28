@@ -1152,7 +1152,156 @@ Threats related to email include the following:
 - Impersonation
 - Forwarding
 
+Wireless Attacks
 
+The most common wireless technologies include the following;
+- Cellular
+- Bluetooth
+- Near Field Communication (NFC)
+- Radio frequency identification
+Wireless local area networks
+
+Cellular networks are operated by telecommunication service providers and are the most widespread wireless networks.
+
+Faster 5G cellular service has allowed service providers to offer fixed wireless service for Internet connectivity.
+
+Telecommunication service providers own, maintain, and manage, their own network equipment and facilities.
+- End users are not responsible for configuring or securing these cellular networks.
+
+Bluetooth Attacks
+
+Bluetooth is a wireless technology that uses short-range radio frequency (RF) transmissions for communications over short distances.
+
+The primary type of Bluetooth network topology is a piconet.
+- It is established when two Bluetooth devices come within range of each other.
+- One device (leader) controls all wireless traffic.
+- The other device (follower) takes commands.
+- (Active followers are sending transmissions.)
+- (Parked followers are connected but not actively participating.)
+
+Bluejacking is an attack that sends unsolicited messages to Bluetooth-enabled devices.
+- Usually involves sending text messages, images, or sounds.
+
+Bluejacking is considered more annoying that harmful because no data is stolen.
+
+Bluesnarfing is an attack that accesses unauthorized information from a wireless devices through a Bluetooth connection.
+- The attacker copies e-mails, contacts, pictures, or other data by connecting to the Bluetooth device without the owner's knowledge.
+
+NFC Attacks
+
+Near field communication (NFC) is a set of standards used to establish communication between devices in close proximity.
+- Once devices are brought within 4 cm of each other or tapped together, two-way communication is established.
+
+Devices using NFC can be active or passive.
+- A passive NFC device contains information that other devices can read but does not read or receive any information. (example; NFC tag)
+- An active NFC device can read information as well as transmit data.
+
+![{AE0AD952-6CE8-4E73-983F-0E7DEAB49C8B}](https://github.com/user-attachments/assets/a5400422-577b-481c-b4c6-ecdfd96c114e)
+
+Radio Frequency Identification (RFID) Attacks
+
+Radio frequency identification (RFID) is commonly used to transmit information between employee identification badges, inventory tags, book labels, and other paper-based tags that can be detected by a proximity reader.
+
+Most RFID tags are passive because they do not have their own power supply.
+- Because they do not require a power supply, they can be very small.
+
+RFID tags are susceptible to attacks such as unauthorized tag access, fake tags, eavesdropping, and RFID cloning.
+
+Wireless Local Area Network Attacks
+
+A wireless local area network (WLAN) is designed to replace or supplement a wired local area network.
+
+it is important to know the following;
+- The different versions of Wi-Fi.
+- The hardware necessary for a wireless network.
+- The different types of WLAN attacks directed at both the enterprise and consumers.
+
+A wireless client network interface card (wireless adapter) performs the same functions as a wired adapter.
+- An antenna sends and receives signals through airwaves.
+
+An access point (AP) is a centrally located WLAN connection device that can send and receive wireless signals.
+- It acts as a "base station" for the wireless network.
+- An AP acts as a bridge between wireless and wired networks because it can connect to a wired network by a cable.
+
+Autonomous APs can manage wireless authentication, encryption, and other functions for wireless client devices.
+- These APs are sometimes called "fat APs"
+APs that do not contain management and configuration functions are called "thin APs"
+
+Controller APs can be managed through a dedicated Wireless LAN Controller (WLC)
+
+A captive portal AP uses a standard web browser to provide information and allows the user to agree to a policy or present valid login credentials.
+
+WLAN Enterprise Attacks
+
+Ina  network, a well-defined boundary or "hard edge" protects data and resources.
+- There are two types of hard edges: a network hard edge and a second is made up of the walls and buildings that house the enterprise.
+
+The introduction of WLANs in enterprises has changed hard edges to "blurred edges"
+
+These are several types of wireless attacks that can be directed at the enterprise.
+
+A rogue AP is an unauthorized access point that allows an attacker to bypass network security configurations.
+- It is usually set up by an insider (employee)
+- It may be set up behind a firewall, opening the network to attacks.
+
+An evil twin is an AP set up by an attacker.
+- It attempts to mimic an authorized AP.
+- Attackers capture transmissions from users to the evil twin AP.
+
+Intercepting Wireless Data
+- An attacker can pick up the RF signal from an open or misconfigured AP.
+
+Wireless Denial Attacks
+- RF (radio frequency) jamming occurs when attackers use intentional RF interference to flood the RF spectrum with enough interference to prevent a device from communicating with the AP.
+- An attacker can create false de-authentication or disassociation management frames that appear to come from another device, causing the client to disconnect from the AP (called a disassociation attack).
+
+Wireless Consumer Attacks
+- Most home users fail to configure any security on their home networks.
+- Attackers can:
+- Steal Data
+- Read Wireless Transmissions
+- Inject Malware
+- Download Harmful Content
+
+Knowledge Check Activity 10-1
+
+Muchaneta is investigating a security incident in which the smartphone of the CEO was compromised and confidential data was stolen. She suspects that it was an attack that used Bluetooth. Which attack would this be?
+
+A. Blueswiping
+B. Bluehiking
+C. Bluejacking
+D. Bluesnarfing
+
+Answer: D. Bluesnarfing
+
+Wired Equivalent Privacy (WEP)
+
+Wired Equivalent Privacy (WEP) is an IEEE 802.11 security protocol designed to ensure that only authorized parties can view transmissions.
+- WEP encrypts the transmission.
+
+A secret key is shared between the wireless client device and access point (AP)
+
+WEP vulnerabilities include the following:
+- WEP can use only a 64-bit or 128-bit number to encrypt.
+- WEP violates the cardinal rule of cryptography: avoid a detectable pattern.
+
+Wi-Fi Protected Setup (WPS)
+
+Wi-Fi Protected Setup (WPS) - two common methods include the following;
+- The PIN method utilizes a PIN printed on a sticker of the wireless router or displayed through a software wizard.
+- The push-button method is where a user pushes buttons and the security configuration takes place.
+
+Design and implementation flaws include the following:
+- There is no lockout limit for entering PINs, the last PIN character is only a checksum, and the wireless router reports the validity of the first and second halves of the PIN separately.
+
+MAC Address Filtering
+
+Media Access Control (MAC) address filtering is the most common type of wireless access control.
+- It permits or blocks device based on MAC address.
+Vulnerabilities of MAC address filtering include the following:
+- MAC addresses are initially exchanged in an unencrypted format.
+- (Attackers can see addresses of approved devices and substitute it on their own device.)
+- Managing a large number of addresses is challenging.
 
 
 
