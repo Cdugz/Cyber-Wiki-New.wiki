@@ -73,4 +73,12 @@ LAB 6-2
  - Then pinged the computers labeled Skiff1 and SkiffLast from both computers labeled Joyce1 and Joyce Last and captured a screenshot.
 - Attempted to ping SkiffLast from computer FosterLast but had issues with the IP and couldn't figure it out, after spending about an hour going through troubleshooting.
 
+LAB 10-1
+- Opened packet tracer and opened my lab from LAB 9-1 and erased the static routes.
+- I then opened up the CLI menu on all routers and did the following; exited config mode, and then typed the command 'version 2', to enter RIPv2.
+- After doing that I entered the new RIP address and connected the networks, testing and successfully receiving pings and packets through the routers.
+- Then I opened the CLI menu again on all routers and typed the command 'show ip route' and documented what I saw.
+- I then clicked on one such packet moving from my West Router (R1) to my Central Router (R2) and documented the packet contents.
+- I did the same for a packet moving from my East Router (R3) to my Central Router (R2).
+
 
