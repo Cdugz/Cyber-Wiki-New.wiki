@@ -1303,6 +1303,38 @@ Vulnerabilities of MAC address filtering include the following:
 - (Attackers can see addresses of approved devices and substitute it on their own device.)
 - Managing a large number of addresses is challenging.
 
+Wi-Fi Protected Access (WPA) was introduced by the Wi-Fi Alliance to fit into the existing WEP engine without requiring extensive hardware upgrades or replacements.
+
+There are two modes of WPA:
+- WPA Personal
+- WPA Enterprise
+
+WPA addresses both encryption and authentication.
+
+Authentication for WPA personal is accomplished using a preshared key (PSK)
+- In a WLAN, a PSK is a secret value that is manually entered on both the AP and each wireless devices.
+- Devices that have the secret key are automatically authenticated by the AP.
+
+Knowledge Check Activity 10-2
+
+Which of these is a vulnerability of MAC address filtering in a WLAN?
+A. Not all operating systems support MACs.
+B. APs use IP addresses instead of MACs.
+C. The user must enter the MAC.
+D. MAC addresses are initially exchanged unencrypted.
+
+Answer: D. MAC addresses are initially exchanged unencrypted.
+
+Identifying rogue APs is known as rogue AP system detection.
+
+There are 4 types of wireless probes that can monitor airwaves for traffic:
+- Wireless device probe
+- Desktop probe
+- Access point probe
+- Dedicated probe
+
+Once a suspicious signal is detected by a wireless probe:
+- The information is sent to a centralized database where WLAN management system software compares it to a list of approved APs.
 
 
 
