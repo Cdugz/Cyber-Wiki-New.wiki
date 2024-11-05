@@ -81,6 +81,16 @@ LAB 10-1
 - I then clicked on one such packet moving from my West Router (R1) to my Central Router (R2) and documented the packet contents.
 - I did the same for a packet moving from my East Router (R3) to my Central Router (R2).
 
+LAB 11-1
+- Opened the already laid-out lab and configured the VLANs on each switch; 10 for ENG, 20 for MKT, and 30 for ACT.
+- I then configured the gigabit ports into Trunk and enabled my custom VLAN channels, and then connected each PC to the switch, and the switches to each other using the Trunk port.
+- I then tested connections using PDUs.
+- Then I opened the command prompts on select computers and pinged others and took screenshots.
+- I then saved the file for LAB 11-1 (part 2)
+
+
+
+
 08/30/24
 
 Intro to OSI Model
