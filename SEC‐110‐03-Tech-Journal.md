@@ -1336,5 +1336,98 @@ There are 4 types of wireless probes that can monitor airwaves for traffic:
 Once a suspicious signal is detected by a wireless probe:
 - The information is sent to a centralized database where WLAN management system software compares it to a list of approved APs.
 
+Cloud computing is a model for enabling convenient, on-demand network access to a shared pool of configurable computing resources.
+- Entities that offer cloud computing are called cloud service providers.
+
+Cloud computing cost savings is due to the following factors:
+- Elasticity and Scalability
+- Pay-per-use
+- On demand
+- Resiliency
+
+![{4BA5B869-A1D0-4D0C-BD92-4BC7FDA25714}](https://github.com/user-attachments/assets/72c7a17d-c435-4436-a0c2-566309a42fa5)
+
+A public cloud is one in which the services and infrastructure are offered to all users with access provided remotely through the Internet.
+
+A community cloud is a cloud that is open only to specific organizations that have common concerns.
+
+A private cloud is created and maintained on a private network.
+
+A hybrid cloud is a combination of public and private clouds.
+
+Instead of using a centralized model, cloud computing takes place in several different locations. (a decentralized model)
+
+![{BEFC814D-A8E9-4A71-BD39-0B35CC8CCFCC}](https://github.com/user-attachments/assets/c575d9a2-a36d-421d-a704-4bad2944b465)
+
+![{55860ECE-B93A-4F39-930D-E76AAB0C57EC}](https://github.com/user-attachments/assets/3cf67511-9485-4f8a-aa0e-3fac8e8fe8de)
+
+![{17293E05-EBF6-45E2-9460-0D0AF117BCB4}](https://github.com/user-attachments/assets/d7aedd17-4ed2-4616-92f0-14ba2ece9121)
+
+![{33747D72-6C21-49C2-9904-D896FA5EBBE1}](https://github.com/user-attachments/assets/f46adc26-6ae8-4f7d-9b3b-b435e9b9833c)
+
+Cloud Models
+
+Software as a Service (SaaS) - the vendor provides access to the vendor's software applications running on a cloud infrastructure.
+
+Platform as a Service (PaaS) - consumers install and run their own specialized applications on the cloud computing network.
+
+Infrastructure as a Service (IaaS)- the vendor allows customers to deploy and run their own software, including OSs and applications.
+
+Anything a a Service (XaaS) - a broad category of subscription services related to cloud computing.
+
+Knowledge Check Activity 11-1
+
+Arsene has been given a project to manage the development of a new company app. He wants to use a cloud model to facilitate the development and deployment. Which cloud model should he likely choose?
+A. SaaS
+B. XaaS
+C. IaaS
+D. PaaS
+
+Answer: D. PaaS
+
+Cloud Vulnerabilities:
+
+![{F139778B-DEA6-427C-AA94-F5E46DFFB8AF}](https://github.com/user-attachments/assets/c74b07aa-a56f-4c8c-83f5-0186239c71f8)
+
+![{5826222F-7080-4D41-88EA-DC3A17B5500D}](https://github.com/user-attachments/assets/0d21b035-e3bc-4e00-94e3-5d13f190b2eb)
+
+Physical networks use the Open Source Interconnection (OSI) seven-layer model to illustrate network functionality
+
+With cloud computing, the OSI model is no longer as useful.
+
+The lack of a conceptual model like the OSI model makes selecting and managing security virtual devices more challenging.
+- Different cloud-based conceptual models are starting to be proposed.
+- (However, no single model has been widely adapted.)
+
+Cloud Security Controls:
+
+Securing cloud computing involves using controls such as the following:
+- Conducting audits: a cloud security audit is an independent examination of cloud service controls.
+- Use Regions and Zones: reliability and resiliency are achieved through duplicating processes across one or more geographical areas (called high availability across zones)
+- Secrets management: enables strong security and improved management of a microservices-based architecture, allowing the entire cloud infrastructure to remain flexible and scalable without sacrificing security.
+
+Best practices of hybrid clouds include the following:
+- Encrypt sensitive data and data traffic between two clouds and inspect all encrypted traffic.
+- Monitor and audit configurations and use automation, rather than manual management.
+- Run regular scans to identify weak points.
+- Secure all endpoints.
+- Enforce zero-trust security.
+
+Knowledge Check Activity 11-2
+
+Based on a common responsibility matrix, which of the following is a cloud service provider NOT responsible for?
+A. Devices
+B. Physical Hosts
+C. Physical Datacenters
+D. Physical Network
+
+Answer: A. Devices
+(Cloud providers are not responsible for devices but leave this duty to users.)
+
+
+
+
+
+
 
 
