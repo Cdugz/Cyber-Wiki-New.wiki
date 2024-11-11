@@ -1424,6 +1424,77 @@ D. Physical Network
 Answer: A. Devices
 (Cloud providers are not responsible for devices but leave this duty to users.)
 
+Virtualization is a means of managing and presenting computer resources without regard to physical layout or location.
+
+Host virtualization is a type of virtualization in which an entire operating system environment is simulated.
+
+A virtual machine (VM) is a simulated software-based emulation of a computer.
+
+The host system runs a VM monitor program that supports one or more "guest systems".
+
+Virtualization is used to consolidate multiple physical servers into VMs that can run on a single physical computer.
+
+The VM monitor program is called a hypervisor, which manages the VM operating systems.
+
+There are two types of hypervisors:
+- Type 1 - Runs directly on the computer's hardware instead of the underlying OS.
+- Type 2 - Runs on the host OS, much like an application.
+
+![{A2A21288-0A3F-47BF-B43F-A760DB8686DA}](https://github.com/user-attachments/assets/78c939f6-91ea-4159-9ccd-64c329f6d52d)
+
+A container holds only the necessary OS components that are needed for that specific application to run.
+- It reduces the necessary hard drive storage space and RAM needed.
+- It allows for containers to start more quickly because the OS does not have to be started.
+
+A common application of virtualization is virtual desktop infrastructure (VDI), which is the process of running a user desktop inside a remote VM that resides on a server.
+
+![{9289FCC2-F512-481A-A00D-1157E8D4C250}](https://github.com/user-attachments/assets/8e5f9c7e-9823-4e5b-8283-20f0598e1ec3)
+
+Advantages of Virtualization
+
+New virtual server machines can be made available (host availability), and resources can easily be expanded or contracted as needed (host elasticity).
+
+Virtualization can reduce costs;
+- Fewer physical computers must be purchased and maintained.
+It can provide uninterrupted server access to users;
+- Virtualization supports live migration, which allows a virtual machine to be moved to a different physical computer with no impact to users.
+
+A software-defined network (SDN) virtualizes parts of the physical network so that it can be more quickly and easily reconfigured.
+- This is accomplished by separating the control plane from the data plane.
+If traffic needs to flow through the network:
+- It receives permission from the SDN controller, which verifies the communication is permitted by the network policy of the enterprise.
+- Once approved, the SDN controller computes a route for the flow to take and adds an entry for that flow in each of the switches along the path.
+
+A software-defined wide area network (SD-WAN) is a virtualized service that connects and extends enterprise WAN networks over large geographical distances.
+
+SD-WAN is designed to solve challenges associated with a traditional WAN, such as integrating connectivity between the service provider and the organization.
+
+Security-related advantages of virtualization include:
+- Test latest security updates by downloading on a virtual machine before installing on production computers.
+- A snapshot of a particular state of a virtual machine can be saved for later use.
+- Testing the existing security configuration (security control testing) can be performed using a simulated network environment.
+- VMs can promote security segregation and isolation.
+- A suspicious program can be loaded into an isolated virtual machine and executed (sandboxing)
+- (If the program is malware, only the virtual machine will be impacted.)
+
+Security-related concerns of virtualized environments include:
+- Not all hypervisors have the necessary security controls to keep out attackers.
+- Existing security tools were designed for single physical servers.
+- VMs must be protected from both outside networks and other VMs on the same physical computer.
+- VMs may be able to "break out" from the contained environment and directly interact with the host OS (called VM escape)
+- (It is important to have virtual machine escape protection.
+
+Knowledge Check Activity 11-3
+
+Which type of hypervisor runs directly on a computer's hardware?
+A. Type 1
+B. Type 2
+C. Type 3
+D. Type 4
+
+Answer: A. Type 1
+
+
 
 
 
