@@ -1494,7 +1494,84 @@ D. Type 4
 
 Answer: A. Type 1
 
+Vulnerability scanning is an examination of the organization's security to uncover weaknesses.
 
+Studying vulnerability scanning involves understanding the following:
+- The basics of a vulnerability scan
+- The sources of data needed for a scan
+- Knowing the decisions that must be made regarding scans
+- Running a scan and analyzing scan reports
+- Addressing the reported vulnerabilities
+
+A vulnerability scan is an ongoing automated process used to identify weaknesses and monitor information security progress.
+
+One specialized type of vulnerability scan examines applications.
+- Many applications use open-source libraries
+- Because these libraries are not owned and controlled by a single entity, attackers frequently infect open-source libraries with malware.
+Analyzing apps can be done using package monitoring tools, which continuously analyze apps for vulnerabilities.
+
+The following are some challenges associated with vulnerability scanning:
+- Volume of scan data
+- Identification of vulnerabilities
+- Technical limitations
+- Remediations
+
+Threat intelligence is data that is collected, processed, and analyzed to understand a threat actor's motives, targets, and attack behaviors.
+
+Some threat intelligence data is owned by an entity and is not available to outsiders.
+
+Some large enterprises hire security researchers who uncover security bugs in their products (called a bug bounty program).
+
+The web has three levels: the clear web, the deep web, and the dark web.
+
+![{E001FCD3-850D-4AD4-AB3C-65E76BFEFE09}](https://github.com/user-attachments/assets/3cac20d9-6769-4531-9ae2-05c18cda11ec)
+
+Knowledge Check Activity 12-1
+
+Why are open-source libraries vulnerable?
+A. These libraries are not owned and controlled by any single entity.
+B. They use coding tools that are considered inferior to standardized tools.
+C. They are "stubs" that cannot be properly verified for malware.
+D. Their platforms are known to be owned and managed by threat actors.
+
+Answer: A. These libraries are not owned and controlled by any single entity.
+
+What should be scanned?
+- Before performing a vulnerability scan, it is important to know the value of specific data.
+- Data should be classified into groups of data that need similar protections.
+- Examples of classifications include confidential, private, sensitive, critical, public, and restricted.
+- Once data has been identified, its value can be determined, and the type and frequency of a vulnerability scan can be calculated.
+
+![{13B2DEC1-5AF9-40D3-B5EA-01A26D1A46C5}](https://github.com/user-attachments/assets/7678fbbe-f138-4bc0-afa1-6c1a38734643)
+
+![{C5444A50-1843-4288-AE66-403CBA61FD2A}](https://github.com/user-attachments/assets/bf52a214-4457-46d4-bbe0-7aedd9cd1104)
+
+![{FE99FC33-AFAE-4365-8F7B-5283F9014696}](https://github.com/user-attachments/assets/f28b9274-5f3c-46c2-9529-9bd6842cf57d)
+
+How should it be scanned?
+- Active scanning sends test traffic transmissions into the network and monitors the responses of the endpoints.
+- Passive scanning does not send any transmissions but instead only listens for normal traffic to learn the needed information.
+- Active scanning can accelerate the collection of data.
+- Not all parts of a network may always be available, which can limit the ability to passively monitor traffic.
+
+An internal vulnerability scan is performed from the vantage point inside the internal network.
+- This has the primary benefit of identifying at-risk systems.
+
+An external vulnerability scan is performed from the vantage outside the network.
+- It targets specific IP addresses that are within the network to identify vulnerabilities.
+
+When should it be scanned?
+- Spread out scans to run at specific times.
+- Move the scans to "off hours" such as nights or weekends.
+- Specific regulations can dictate how frequently a vulnerability scan must be performed.
+- The organization's tolerance for exposure to a vulnerability is known as a risk appetite.
+- (Systems with low-risk appetite may be scanned more frequently.)
+
+![{D7C4D9A1-B977-4676-99A8-AAF61EC0696C}](https://github.com/user-attachments/assets/de4839b5-19a9-4f90-a391-53fee21e0357)
+
+![{08B5FC58-025D-4ECD-BFA5-DBCA9E059DA2}](https://github.com/user-attachments/assets/e0760971-0fbf-40f3-9fc2-3fd470a5ed4d)
+
+![{D7A5296F-EC06-4A83-A0D3-7F5D10B8FE4A}](https://github.com/user-attachments/assets/75310429-f6c4-4b2d-a3ab-34b563227069)
 
 
 
