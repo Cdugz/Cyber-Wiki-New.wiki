@@ -1573,6 +1573,12 @@ When should it be scanned?
 
 ![{D7A5296F-EC06-4A83-A0D3-7F5D10B8FE4A}](https://github.com/user-attachments/assets/75310429-f6c4-4b2d-a3ab-34b563227069)
 
+Two types of scans include the following:
+- In a credentialed scan, valid authentication credentials are supplied to the vulnerability scanner to mimic the work of a threat actor who possesses these credentials.
+- A non-credentialed scan provides no such authentication information.
+
+
+
 
 
 
