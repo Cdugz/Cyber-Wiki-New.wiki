@@ -1577,6 +1577,94 @@ Two types of scans include the following:
 - In a credentialed scan, valid authentication credentials are supplied to the vulnerability scanner to mimic the work of a threat actor who possesses these credentials.
 - A non-credentialed scan provides no such authentication information.
 
+Vulnerability scan results should be validated for confirmation.
+
+If the scan were 100 percent accurate, then the organization would know that a future attack would accurately trigger an alarm. (true positive)
+
+The absence of an attack would not trigger an alarm (true negative)
+
+A false positive is an alarm that is raised when there is no problem.
+
+A false negative is the failure to raise an alarm when there is an issue.
+
+To remediate vulnerabilities, the first step is to prioritize vulnerabilities.
+
+Criteria used for prioritizing vulnerabilities includes the following;
+- Common Vulnerability Scoring System (CVSS), which contains numeric scores generated using a complex formula that considers such variables as the access vector, attack complexity, authentication, confidentiality of data, and integrity and availability.
+- Common Weakness Enumeration (CWE), which ranks based on a vulnerability classification system.
+
+Once vulnerabilities are prioritized, take the following action steps:
+- Patch and harden.
+- Address difficult vulnerabilities.
+- Identify exceptions and exemptions.
+- Analyze network segmentation.
+- Verify mitigation.
+
+Knowledge Check Activity 12-2
+
+Borysko needs to specify which devices need to be included in the next vulnerability scan. What parameter must he set?
+A. Sensitivity Level
+B. Region
+C. Scope
+D. NET-SCAN
+
+Answer: C. Scope
+- The scope sets the parameter of which devices need to be scanned.
+
+An audit is an examination of results to verify their accuracy.
+
+An assessment is a judgement made about those results.
+- It involves actions necessary to make what was assessed brought back into conformity with the required standards.
+
+Audits and assessments can be internal and external.
+
+Internal audits (self-assessments) are performed by company employees and are used to identify the actions needed to put what was assessed back into compliance to mandated standards.
+
+An audit committee is one of the major operating committees of a company's board of directors.
+- It oversees the organization's financial statements and reporting by providing proof (attestation) that the organization is in compliance with required standards.
+
+External assessments are performed by professionals from outside the organization.
+- These professionals perform an independent third-party audit.
+Their assessments of the organization are often to ensure that the company is compliant with regulatory requirements as set forth by outside bodies.
+
+A penetration test attempts to uncover vulnerabilities and then exploit them.
+
+A vulnerability scan is considered a defensive assessment, and a penetration test is an offensive assessment that proves the system for weakness.
+
+Penetration testing that probes for weaknesses in physical security controls are called physical penetration testing.
+- Those that probe both technical and physical weaknesses are integrated penetration tests.
+
+Using internal employees for penetration testing offers the following advantages:
+- Little or no additional cost, the test can be conducted much more quickly, it can be used to enhance the training of the employees and raise awareness of security risks.
+
+Internal tests can have several disadvantages:
+- Inside knowledge, lack of expertise, and reluctance to reveal a vulnerability.
+
+Contracting with an external third-party pen testing consultant offers the following advantages:
+- Expertise
+- Credentials
+- Experience
+- Focus
+
+One of the first tasks of testers is to perform preliminary information gathering from outside the organization.
+- This reconnaissance involves directly probing for vulnerabilities and useful information.
+- Passive reconnaissance occurs when the tester uses tools that do not raise any alarms.
+
+![{43F536E1-0A5A-49E1-9955-FC16EC901959}](https://github.com/user-attachments/assets/3252285c-5965-45cb-9c3f-151cc711d66a)
+
+Knowledge Check Activity 12-3
+
+Kostyantyn has been asked to explore part of the web that is the domain of threat actors to look for information about the latest types of attacks. What are of the web will he explore?
+A. The Dark Web
+B. The Deep Web.
+C. The Black Web.
+D. The Restricted Web.
+
+Answer: A. The Dark Web
+- The dark web is like the deep web in that it is beyond the reach of a normal search engine, but it is the domain of threat actors. Using special software such as Tor or I2P (Invisible Internet Project) will mask the user's identity to allow for malicious activity such as selling drugs and stolen personal information and buying and selling malicious software used for attacks.
+
+
+
 
 
 
