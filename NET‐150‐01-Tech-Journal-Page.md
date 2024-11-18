@@ -88,6 +88,12 @@ LAB 11-1
 - Then I opened the command prompts on select computers and pinged others and took screenshots.
 - I then saved the file for LAB 11-1 (part 2)
 
+LAB 12-1
+- I set up the wireless router through its settings, putting in IPs and security settings like my network name and password.
+- I then connected each laptop to the wireless network through the wireless setup on the laptops
+- I connected the web server, and router, and wireless router together using the cross-over wires.
+- I then set the IPs on the router and web server.
+- I then ran into trouble trying to get onto the web browser using the laptops even though everything was correctly connected. I then found out the issue was because I was typing a website name into the web browser and not the IP of the web server, as I had forgotten about not having DNS.
 
 
 
