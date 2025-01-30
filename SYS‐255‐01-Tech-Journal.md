@@ -9,3 +9,12 @@ LAB-1
 - Then entered the LAN into the search bar of the VM and realized I forgot the login credentials.
 - Jumped through a few hoops, got back into the pfsense console and reset the login back to the default.
 - Logged into Pfsense and set up the Wizard.
+
+LAB-2
+
+- Starting off the VCenter VMs were down, so we had to use VMWare Workstation to complete the lab.
+- I then opened the server and began to configure it and the DNS Settings, (ips, domain names, etc.)
+- Then, I installed ADDS and set it up, running into no issues, going through the Wizard.
+- Added DNS records, such as forward lookup and reverse lookup.
+- I set my hostname on my Workstation, created two new users, one admin, and the other not.
+- Then added my workstation to my domain, and began the final part of the lab.
