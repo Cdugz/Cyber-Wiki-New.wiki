@@ -30,5 +30,8 @@ Linux Permissions
 
 - To create users: useradd "name", then do: passwd "name", and create password.
 - To add users to a group: usermod -aG "group" "name"
-- To give perms with the rwx directory: chmod g+w "filename"
-- To create files: echo 'Random sample text' > test3.txt
+- to create directory: mkdir home/"directory name"
+- to create file in directory: echo "...." > /home/"directory name"/"filename"
+- to allow certain group permissions to a file within a directory: sudo chown root:"group name" /home/"directory name"
+
+
