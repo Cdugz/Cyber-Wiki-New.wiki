@@ -25,3 +25,10 @@ LAB-3
 - I then configured the network settings and added a privileged user to the dhcp01.
 - Then I tested and verified my connectivity by pings, and then added dhcp01 to the dns list for ad01.
 - Then I remote controlled dhcp01 from wks01 and completed the lab.
+
+Linux Permissions
+
+- To create users: useradd <name>, then do: passwd <name>, and create password.
+- To add users to a group: usermod -aG <group> <name>
+- To mess with the rwx directory: chmod +rwx <filename>... -rwx to remove permissions
+- To create files: echo 'Random sample text' > test3.txt
