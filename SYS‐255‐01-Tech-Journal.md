@@ -18,3 +18,10 @@ LAB-2
 - Added DNS records, such as forward lookup and reverse lookup.
 - I set my hostname on my Workstation, created two new users, one admin, and the other not.
 - Then added my workstation to my domain, and began the final part of the lab.
+
+LAB-3
+
+- To begin I recompleted LAB-2 on VCenter and began LAB-3
+- I then configured the network settings and added a privileged user to the dhcp01.
+- Then I tested and verified my connectivity by pings, and then added dhcp01 to the dns list for ad01.
+- Then I remote controlled dhcp01 from wks01 and completed the lab.
