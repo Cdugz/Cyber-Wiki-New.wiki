@@ -23,6 +23,7 @@ LAB-3
 
 - To begin I recompleted LAB-2 on VCenter and began LAB-3
 - I then configured the network settings and added a privileged user to the dhcp01.
+- Specifically, I obtained root privilege and then used the command 'nmtui' to open the configuration menu and went to the Network Configuration tab, before inserting the given IP information.
 - Then I tested and verified my connectivity by pings, and then added dhcp01 to the dns list for ad01.
 - Then I remote controlled dhcp01 from wks01 and completed the lab.
 
