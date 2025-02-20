@@ -34,4 +34,10 @@ Linux Permissions
 - to create file in directory: echo "...." > /home/"directory name"/"filename"
 - to allow certain group permissions to a file within a directory: sudo chown root:"group name" /home/"directory name"
 
+LAB-4
 
+- I began the lab by installing and using PuTTY to connect to my DHCP and then used that to install DHCP services on my DHCP.
+- While configuring and starting the DHCP I ran into trouble and had to take a break and then realized it was all just because of an extra zero.
+- Then configured the firewall to allow the DHCP traffic through.
+- Changed my workstation's ethernet settings from static to dynamic.
+- Then captured the DNS and DHCP packets in wireshark and finished the lab.
