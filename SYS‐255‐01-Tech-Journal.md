@@ -42,3 +42,7 @@ LAB-4
 - Then configured the firewall to allow the DHCP traffic through.
 - Changed my workstation's ethernet settings from static to dynamic.
 - Then captured the DNS and DHCP packets in wireshark and finished the lab.
+
+LAB-5 (Assessment Chart)
+![assessmentdiagram drawio](https://github.com/user-attachments/assets/a7165d38-ee43-4ed0-af86-63bf9c7351af)
+
