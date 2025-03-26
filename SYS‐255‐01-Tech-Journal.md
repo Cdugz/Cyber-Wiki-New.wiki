@@ -46,3 +46,5 @@ LAB-4
 LAB-5 (Assessment Chart)
 ![assessmentdiagram drawio](https://github.com/user-attachments/assets/a7165d38-ee43-4ed0-af86-63bf9c7351af)
 
+DCHP is Down!
+- I started by installing DHCP Server onto my ad02 VM, and set it up, before also setting up the DHCP Server Tools on fs01, and open DHCP through Tools, and added server, added the authorized DHCP server,  and then added a new scope, added the Usable Host IPs, and the Subnet Mask, configured the lease, and then added the default gateway IP, and connected it to the domain. 
