@@ -48,3 +48,18 @@ LAB-5 (Assessment Chart)
 
 DCHP is Down!
 - I started by installing DHCP Server onto my ad02 VM, and set it up, before also setting up the DHCP Server Tools on fs01, and open DHCP through Tools, and added server, added the authorized DHCP server,  and then added a new scope, added the Usable Host IPs, and the Subnet Mask, configured the lease, and then added the default gateway IP, and connected it to the domain. 
+
+Apache Lab
+
+To Join a Linux System to a Domain
+
+- First install realmd using this code as a sudo user: (yum install realmd samba samba-common oddjob oddjob-mkhomedir sssd)
+- Then, use this code: (realm join --user=(your domain admin name, such as; assessment-adm)@(your domain.local in caps; ASSESSMENT.LOCAL) (your domain.local again, but not in caps; assessment.local)
+- Then, to verify a successful join, type: (realm list) and then go to your active directory users and computers and find the added system.
+
+To Install Apache (httpd) 
+
+- To begin, use the code: (yum install httpd)
+- Then add ports 80/tcp and 443/tcp.
+- Then use systemctl to start the httpd daemon.
+- Then test it by opening a page on a browser with your Linux Server hostname in the searchbar, such as: http://web01-test, and if it comes up with a page that says Testing 123, or some kind of other placeholder page, it worked, if it says no connection, check the status of your httpd using: (systemctl status httpd).
